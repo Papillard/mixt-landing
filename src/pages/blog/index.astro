@@ -5,15 +5,15 @@ import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
 import MobileStickyCta from '../../components/MobileStickyCta.astro';
 import PhotoPlaceholder from '../../components/PhotoPlaceholder.astro';
-import { SITE } from '../../data/schema';
+import { SITE, dermatologist } from '../../data/schema';
 
 const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.datePublished.getTime() - a.data.datePublished.getTime(),
 );
 
-const title = 'Dossiers peau Mixt : rosacée, couperose, acné, taches';
+const title = 'Rosacée, acné, taches : dossiers validés par une dermatologue';
 const description =
-  "Des articles clairs sur les problèmes de peau : rosacée, couperose, acné adulte, masque de grossesse et taches. Ce qui marche, ce qui ne suffit pas, quand consulter.";
+  "Des articles clairs, relus par Dr Bethsabée Levy Garel, dermatologue : rosacée, couperose, acné adulte, masque de grossesse et taches. Ce qui marche, quand consulter.";
 
 const structuredData = {
   '@context': 'https://schema.org',
@@ -25,8 +25,10 @@ const structuredData = {
       name: title,
       description,
       inLanguage: 'fr-FR',
+      reviewedBy: { '@id': dermatologist['@id'] },
       blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.data.h1, url: `${SITE}/blog/${p.id}/` })),
     },
+    dermatologist,
     {
       '@type': 'BreadcrumbList',
       '@id': `${SITE}/blog/#breadcrumb`,
@@ -51,6 +53,12 @@ const structuredData = {
       <p class="mt-6 text-[17px] md:text-[19px] leading-[1.6] text-ink-2 max-w-[640px]">
         Rosacée, couperose, acné adulte, taches : ce que font les traitements, leurs limites, et les signes qui justifient un avis médical.
       </p>
+      <a href="/#dermatologue" class="group mt-7 inline-flex items-center gap-3 rounded-full border border-black/[0.08] bg-white py-1.5 pl-1.5 pr-5 no-underline">
+        <img src="/images/shoot-dermatologue-avatar.webp" alt="" width="36" height="36" class="h-9 w-9 shrink-0 rounded-full object-cover" />
+        <span class="text-[13.5px] leading-tight text-ink-2">
+          Tous nos dossiers sont relus et validés par <strong class="font-semibold text-ink group-hover:text-ember-deep transition-colors">Dr Bethsabée Levy Garel</strong>, dermatologue
+        </span>
+      </a>
     </div>
   </section>
 

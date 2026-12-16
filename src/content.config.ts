@@ -28,7 +28,8 @@ const blog = defineCollection({
     ctaTopic: z.string().optional(),
     datePublished: z.coerce.date(),
     dateModified: z.coerce.date(),
-    reviewedBy: z.string().default('Relecture médicale en cours'),
+    /** date de relecture par la dermatologue (Dr Levy Garel). Absent = « Relecture médicale en cours » */
+    reviewedOn: z.coerce.date().optional(),
     /** encadré « Quand consulter » : une ligne par signe */
     whenToConsult: z.array(z.string()).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),

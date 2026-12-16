@@ -9,7 +9,8 @@ heroImageAlt: "Portrait de face, petits boutons et marques rouges sur le nez et 
 pillar: hyperpigmentation
 ctaTopic: "peau"
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "De nouveaux boutons continuent d'apparaître et laissent chacun une marque"
   - "Des boutons profonds et douloureux, sous la peau, qui durent des jours"

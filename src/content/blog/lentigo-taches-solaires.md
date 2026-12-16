@@ -9,7 +9,8 @@ heroImageAlt: "Gros plan d'une pommette avec plusieurs petites taches brunes de 
 pillar: hyperpigmentation
 ctaTopic: "taches"
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "Une tache qui change : elle grandit, fonce, change de forme ou de couleur en quelques mois"
   - "Une tache qui ne ressemble pas aux autres, avec des bords irréguliers ou plusieurs couleurs (brun, noir, rouge, gris)"
@@ -43,7 +44,7 @@ Un lentigo solaire (on dit aussi lentigo actinique, ou, à tort, « tache de vie
 
 Sous la tache, les cellules qui fabriquent le pigment (les mélanocytes) sont un peu plus nombreuses et produisent plus de mélanine. C'est une réaction de la peau aux ultraviolets accumulés, pas un problème de santé en soi. Les lentigos apparaissent en général après 40 ans, plus tôt chez les personnes qui ont beaucoup bronzé, fait des UV en cabine ou vécu dans un pays très ensoleillé.
 
-Ce qui les distingue des taches de rousseur : les taches de rousseur sont plus petites, apparaissent dès l'enfance chez les peaux claires, foncent en été et pâlissent en hiver. Le lentigo, lui, ne pâlit pas à la fin de l'été. Une fois installé, il reste.
+Ce qui les distingue des taches de rousseur : les taches de rousseur sont plus petites, apparaissent dès l'enfance chez les peaux claires, foncent en été et pâlissent en hiver. Le lentigo, lui, peut pâlir un peu en hiver, mais il ne disparaît pas : une fois installé, il reste.
 
 La « tache solaire du visage » que beaucoup de personnes cherchent à faire partir est presque toujours un lentigo. Presque toujours, pas toujours : d'autres taches brunes lui ressemblent, et certaines ne se traitent pas du tout de la même façon.
 
@@ -54,7 +55,7 @@ Quand on tape « tache marron sur la peau » ou « tache brune sur la peau », o
 <div class="grid grid-cols-2 gap-x-5 gap-y-8 my-8">
 <figure class="m-0">
 <img src="/images/real/gros-plan-serie-taches-solaires-01.webp" alt="Gros plan : lentigos solaires sur la pommette" loading="lazy" class="w-full rounded-[16px] object-cover" style="aspect-ratio: 4/5; margin: 0;" />
-<figcaption class="mt-3 text-[15px] leading-snug text-ink-3"><strong class="block text-ink text-[16px] mb-1">Lentigo solaire</strong>Petites taches brunes nettes, rondes ou ovales, sur les zones exposées. Elles ne pâlissent pas en hiver.</figcaption>
+<figcaption class="mt-3 text-[15px] leading-snug text-ink-3"><strong class="block text-ink text-[16px] mb-1">Lentigo solaire</strong>Petites taches brunes nettes, rondes ou ovales, sur les zones exposées. Elles pâlissent un peu en hiver, sans disparaître.</figcaption>
 </figure>
 <figure class="m-0">
 <img src="/images/real/gros-plan-serie-melasma-01.webp" alt="Gros plan : mélasma sur la joue" loading="lazy" class="w-full rounded-[16px] object-cover" style="aspect-ratio: 4/5; margin: 0;" />
@@ -72,7 +73,7 @@ Quand on tape « tache marron sur la peau » ou « tache brune sur la peau », o
 
 ### Le mélasma
 
-Le mélasma, aussi appelé masque de grossesse, forme des plaques brunes plus larges que les lentigos, aux contours flous, souvent symétriques : front, joues, tempes, au-dessus de la lèvre supérieure. Il apparaît plutôt entre 20 et 50 ans, pendant une grossesse, sous pilule ou sans raison évidente, et fonce nettement au soleil. Il a une composante hormonale que le lentigo n'a pas. C'est la différence qui compte le plus en pratique : certains lasers qui effacent un lentigo peuvent aggraver un mélasma. Notre page [masque de grossesse et taches](/taches/) lui est consacrée.
+Le mélasma, aussi appelé pigmentation hormonale ou masque de grossesse (un nom simplifié, car il peut aussi apparaître en dehors d'une grossesse), forme des plaques brunes plus larges que les lentigos, aux contours flous, souvent symétriques : front, joues, tempes, au-dessus de la lèvre supérieure. Il apparaît plutôt entre 20 et 50 ans, pendant une grossesse, sous pilule ou sans raison évidente, et fonce nettement au soleil. Il a une composante hormonale que le lentigo n'a pas. C'est la différence qui compte le plus en pratique : certains lasers qui effacent un lentigo peuvent aggraver un mélasma. Notre page [masque de grossesse et taches](/taches/) lui est consacrée.
 
 ### La kératose séborrhéique
 
@@ -135,6 +136,7 @@ Ils agissent lentement, sur plusieurs mois, et donnent de meilleurs résultats s
 | Acide azélaïque | Freine la fabrication de mélanine | Bien toléré, en vente libre ou sur prescription selon la dose |
 | Acide glycolique | Exfolie et accélère le renouvellement de la peau | Peut irriter, rend la peau plus sensible au soleil |
 | Rétinoïdes (rétinol, trétinoïne) | Accélèrent le renouvellement, dispersent le pigment | Irritants au début, la trétinoïne est sur prescription |
+| Thiamidol | Freine la fabrication de mélanine | Bien toléré, en vente libre, étudié sur les taches solaires et le mélasma |
 | Hydroquinone | Bloque fortement la fabrication de mélanine | Sur prescription uniquement, durée limitée, sous surveillance médicale |
 
 Sur prescription, un médecin peut associer plusieurs de ces actifs dans une même préparation, à des dosages adaptés à votre peau, si c'est indiqué. L'hydroquinone et la trétinoïne ne s'utilisent pas sans avis médical : mal utilisées, elles irritent et peuvent laisser des taches plus foncées.

@@ -9,8 +9,8 @@ heroImageAlt: "Séance de laser vasculaire sur la joue, yeux protégés par des 
 pillar: "rosacee"
 ctaTopic: "couperose"
 datePublished: 2026-11-23
-dateModified: 2026-11-23
-reviewedBy: "Relecture médicale en cours"
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "Les rougeurs reviennent par poussées, avec une sensation de chaleur ou de brûlure."
   - "Des boutons rouges ou des petites pustules apparaissent sur les joues, le nez ou le menton."

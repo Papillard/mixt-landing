@@ -1,6 +1,6 @@
 ---
 title: "Rosacée oculaire : symptômes, photos et que faire"
-description: "Yeux secs, rouges, paupières gonflées : comment reconnaître une rosacée oculaire, quand voir un ophtalmologiste en urgence et comment la suivre."
+description: "Yeux secs, rouges, paupières gonflées : comment reconnaître une rosacée oculaire, quand voir un ophtalmologue en urgence et comment la suivre."
 h1: "Rosacée oculaire : symptômes, photos, que faire"
 kicker: "Rosacée · Yeux et paupières"
 intro: "Des yeux qui piquent tous les matins, des paupières rouges, un orgelet qui revient. La rosacée ne touche pas que les joues : chez beaucoup de personnes, elle atteint aussi les yeux, parfois avant la peau. Voici comment la reconnaître et ce qui doit vous faire consulter vite."
@@ -8,9 +8,10 @@ heroImage: "/images/real/gros-plan-oeil-paupiere-01.webp"
 heroImageAlt: "Gros plan d'un œil, bord de paupière rosé et fins vaisseaux sur le blanc de l'œil"
 pillar: rosacee
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
-  - "Une douleur dans l'œil, pas seulement une gêne ou un picotement : ophtalmologiste ou urgences ophtalmologiques le jour même"
+  - "Une douleur dans l'œil, pas seulement une gêne ou un picotement : ophtalmologue ou urgences ophtalmologiques le jour même"
   - "Une baisse de la vision, une vision floue qui ne s'éclaircit pas en clignant des yeux"
   - "La lumière devient difficile à supporter, ou une tache blanche apparaît sur la partie colorée de l'œil"
   - "Des yeux rouges, secs ou qui brûlent depuis plusieurs semaines, malgré les larmes artificielles et le soin des paupières"
@@ -18,15 +19,15 @@ whenToConsult:
   - "Des rougeurs du visage en plus de la gêne aux yeux, jamais évaluées par un médecin"
 faq:
   - q: "Rosacée oculaire : peut-on devenir aveugle ?"
-    a: "C'est rare. La grande majorité des rosacées oculaires restent limitées aux paupières et à la surface de l'œil : gêne, sécheresse, rougeur. Le risque pour la vision vient d'une atteinte de la cornée (kératite, ulcère), qui se manifeste par une douleur, une gêne à la lumière ou une baisse de vision. Dans ce cas, il faut voir un ophtalmologiste en urgence : traitée à temps, cette complication est le plus souvent maîtrisée."
+    a: "C'est rare. La grande majorité des rosacées oculaires restent limitées aux paupières et à la surface de l'œil : gêne, sécheresse, rougeur. Le risque pour la vision vient d'une atteinte de la cornée (kératite, ulcère), qui se manifeste par une douleur, une gêne à la lumière ou une baisse de vision. Dans ce cas, il faut voir un ophtalmologue en urgence : traitée à temps, cette complication est le plus souvent maîtrisée."
   - q: "Peut-on avoir une rosacée oculaire sans rougeurs sur le visage ?"
-    a: "Oui. Chez environ une personne sur cinq, les signes aux yeux apparaissent avant ceux de la peau, et certaines formes restent discrètes sur le visage. Une blépharite qui ne guérit pas ou des chalazions à répétition peuvent amener l'ophtalmologiste à évoquer une rosacée, même quand les joues semblent normales."
+    a: "Oui. Chez environ une personne sur cinq, les signes aux yeux apparaissent avant ceux de la peau, et certaines formes restent discrètes sur le visage. Une blépharite qui ne guérit pas ou des chalazions à répétition peuvent amener l'ophtalmologue à évoquer une rosacée, même quand les joues semblent normales."
   - q: "La rosacée oculaire se guérit-elle ?"
     a: "La rosacée est une maladie chronique, qui évolue par poussées. On ne parle pas de guérison définitive, mais les symptômes peuvent être bien contrôlés avec le soin quotidien des paupières et, si c'est indiqué, un traitement prescrit par un médecin. Les périodes calmes peuvent durer longtemps."
   - q: "Quel médecin consulter pour une rosacée oculaire ?"
-    a: "L'ophtalmologiste pour l'œil : c'est lui qui examine la cornée et les glandes des paupières, et qu'il faut voir en urgence en cas de douleur ou de baisse de vision. Pour la rosacée du visage, un médecin généraliste peut poser le diagnostic, proposer un traitement et l'ajuster dans le temps. Les deux suivis se complètent."
+    a: "L'ophtalmologue pour l'œil : c'est lui qui examine la cornée et les glandes des paupières, et qu'il faut voir en urgence en cas de douleur ou de baisse de vision. Pour la rosacée du visage, un médecin généraliste peut poser le diagnostic, proposer un traitement et l'ajuster dans le temps. Les deux suivis se complètent."
   - q: "Peut-on porter des lentilles et du maquillage avec une rosacée oculaire ?"
-    a: "Pendant une poussée, mieux vaut passer aux lunettes : les lentilles aggravent la sécheresse et l'irritation. Pour le maquillage des yeux, gardez des produits simples, démaquillez doucement chaque soir et évitez l'eye-liner sur le bord interne de la paupière, qui obstrue les glandes. Demandez l'avis de votre ophtalmologiste si la gêne persiste."
+    a: "Pendant une poussée, mieux vaut passer aux lunettes : les lentilles aggravent la sécheresse et l'irritation. Pour le maquillage des yeux, gardez des produits simples, démaquillez doucement chaque soir et évitez l'eye-liner sur le bord interne de la paupière, qui obstrue les glandes. Demandez l'avis de votre ophtalmologue si la gêne persiste."
   - q: "La rosacée oculaire est-elle contagieuse ?"
     a: "Non. Il s'agit d'une inflammation chronique des paupières et de la surface de l'œil, pas d'une infection qui se transmet. Une conjonctivite infectieuse, elle, peut l'être : c'est une raison de plus de faire examiner un œil rouge qui ne passe pas."
 related:
@@ -78,7 +79,7 @@ Les recherches « rosacée oculaire photo » sont nombreuses, et c'est logique :
 - **Œil rouge et sec** : blanc de l'œil rosé, plus marqué dans les coins, sans écoulement épais (photo ci-dessous).
 - **Chalazion** : petite boule ferme dans la paupière, souvent avec des rougeurs sur les pommettes et le nez.
 
-Une photo ne remplace pas un examen : seul l'ophtalmologiste voit la cornée et les glandes au microscope.
+Une photo ne remplace pas un examen : seul l'ophtalmologue voit la cornée et les glandes au microscope.
 
 <figure class="my-8">
 <img src="/images/real/gros-plan-rosacee-oculaire-oeil-rouge-01.webp" alt="Gros plan d'un œil rouge avec de fins vaisseaux visibles sur le blanc de l'œil" loading="lazy" class="w-full rounded-[20px] object-cover" style="aspect-ratio: 16/9;" />
@@ -92,13 +93,13 @@ Si vous vous reconnaissez dans l'une de ces descriptions et que vous avez aussi 
 
 C'est la question qui inquiète le plus, et la réponse est rassurante : la perte de la vue due à une rosacée oculaire est rare. Dans la grande majorité des cas, l'atteinte reste limitée aux paupières et à la surface de l'œil. C'est gênant, parfois douloureux au quotidien, mais sans danger pour la vision.
 
-Le risque existe quand l'inflammation atteint la cornée, la vitre transparente à l'avant de l'œil. Il peut alors se former une kératite, un ulcère, puis une cicatrice qui trouble la vision. Ces complications sont rares et se signalent par des symptômes nets : douleur, gêne forte à la lumière, baisse de vision. Repérées et traitées tôt par un ophtalmologiste, elles sont le plus souvent maîtrisées.
+Le risque existe quand l'inflammation atteint la cornée, la vitre transparente à l'avant de l'œil. Il peut alors se former une kératite, un ulcère, puis une cicatrice qui trouble la vision. Ces complications sont rares et se signalent par des symptômes nets : douleur, gêne forte à la lumière, baisse de vision. Repérées et traitées tôt par un ophtalmologue, elles sont le plus souvent maîtrisées.
 
 En pratique, une rosacée oculaire bien suivie a peu de chances de menacer la vue. Ce qui fait courir un risque, c'est de laisser traîner des symptômes qui changent de nature.
 
-## Quand voir un ophtalmologiste en urgence
+## Quand voir un ophtalmologue en urgence
 
-Certains signes ne relèvent ni d'un collyre acheté en pharmacie, ni d'une téléconsultation. Ils demandent un examen de l'œil le jour même, chez un ophtalmologiste ou aux urgences ophtalmologiques :
+Certains signes ne relèvent ni d'un collyre acheté en pharmacie, ni d'une téléconsultation. Ils demandent un examen de l'œil le jour même, chez un ophtalmologue ou aux urgences ophtalmologiques :
 
 - une **douleur** dans l'œil, différente de la sensation de sable habituelle ;
 - une **baisse de la vision**, ou une vision floue qui ne revient pas en clignant ;
@@ -106,13 +107,13 @@ Certains signes ne relèvent ni d'un collyre acheté en pharmacie, ni d'une tél
 - une **tache blanche** visible sur la partie colorée de l'œil ;
 - un œil très rouge d'un seul côté, qui s'aggrave en quelques heures.
 
-En dehors de ces situations, un rendez-vous classique chez l'ophtalmologiste est justifié si la gêne dure depuis plusieurs semaines malgré les soins des paupières, ou si les chalazions se répètent.
+En dehors de ces situations, un rendez-vous classique chez l'ophtalmologue est justifié si la gêne dure depuis plusieurs semaines malgré les soins des paupières, ou si les chalazions se répètent.
 
 ## Le lien avec la rosacée du visage
 
 La rosacée oculaire et la rosacée cutanée sont deux visages de la même maladie. Les [symptômes de la rosacée du visage](/rosacee/) sont souvent les premiers repérés : rougeurs sur les joues et le nez qui montent avec la chaleur, l'alcool, les plats épicés ou le stress ; petits vaisseaux visibles ; peau qui chauffe ou picote ; parfois des boutons rouges sans points noirs, ce qu'on appelle la [rosacée papulo-pustuleuse](/blog/rosacee-papulo-pustuleuse/).
 
-L'intensité des signes aux yeux ne suit pas forcément celle de la peau. On peut avoir une rosacée légère du visage et des yeux très gênés, ou l'inverse. C'est pour cela qu'il vaut la peine de parler de ses yeux au médecin qui suit la peau, et de ses rougeurs à l'ophtalmologiste.
+L'intensité des signes aux yeux ne suit pas forcément celle de la peau. On peut avoir une rosacée légère du visage et des yeux très gênés, ou l'inverse. C'est pour cela qu'il vaut la peine de parler de ses yeux au médecin qui suit la peau, et de ses rougeurs à l'ophtalmologue.
 
 Les déclencheurs sont en partie les mêmes : chaleur, soleil, vent, air sec ou climatisé, alcool, boissons très chaudes. Les repérer aide à calmer les deux.
 
@@ -140,7 +141,7 @@ Faites des pauses devant les écrans et pensez à cligner des yeux. Portez des l
 
 Quand le soin des paupières ne suffit pas, un traitement médical peut être discuté. Il dépend de l'examen et se décide avec un médecin. Les noms ci-dessous sont donnés à titre d'information, pas comme une liste à demander.
 
-- **Côté œil**, l'ophtalmologiste peut proposer des collyres anti-inflammatoires ou antibiotiques (par exemple à base d'azithromycine), ou un collyre à la ciclosporine pour les formes qui durent. Certaines techniques en cabinet visent les glandes de Meibomius.
+- **Côté œil**, l'ophtalmologue peut proposer des collyres anti-inflammatoires ou antibiotiques (par exemple à base d'azithromycine), ou un collyre à la ciclosporine pour les formes qui durent. Certaines techniques en cabinet visent les glandes de Meibomius.
 - **Par voie orale**, une cycline à faible dose, comme la doxycycline, est parfois prescrite pour son effet anti-inflammatoire sur les glandes des paupières. Elle n'est pas adaptée à tout le monde et est contre-indiquée pendant la grossesse.
 - **Côté peau**, traiter la rosacée du visage (crèmes à base de métronidazole, d'ivermectine ou d'acide azélaïque, selon le cas) aide à calmer l'ensemble de l'inflammation. Ces crèmes ne s'appliquent pas dans l'œil.
 
@@ -150,6 +151,6 @@ Si vous êtes enceinte, allaitez ou avez un projet de grossesse, dites-le d'embl
 
 La rosacée oculaire ne se règle pas en une consultation. Elle évolue par poussées, avec des périodes calmes qui peuvent durer. Ce qui change les choses, c'est un suivi qui permet d'ajuster : renforcer le soin des paupières l'hiver, revoir un traitement qui irrite, repérer tôt une poussée.
 
-Chez Mixt, un médecin partenaire s'occupe de votre rosacée du visage en téléconsultation, avec des protocoles conçus avec une dermatologue. Il reprend votre histoire de peau, étudie vos photos avant la consultation, construit un plan de traitement et peut prescrire, si c'est indiqué, une préparation adaptée à votre peau. Une téléconsultation ne remplace pas l'examen de l'œil : si vos yeux sont gênés, le médecin vous orientera vers un ophtalmologiste, et les deux suivis avancent ensemble.
+Chez Mixt, un médecin partenaire s'occupe de votre rosacée du visage en téléconsultation, avec des protocoles conçus avec une dermatologue. Il reprend votre histoire de peau, étudie vos photos avant la consultation, construit un plan de traitement et peut prescrire, si c'est indiqué, une préparation adaptée à votre peau. Une téléconsultation ne remplace pas l'examen de l'œil : si vos yeux sont gênés, le médecin vous orientera vers un ophtalmologue, et les deux suivis avancent ensemble.
 
 Pour commencer, le bilan en ligne prend quelques minutes : des questions sur vos rougeurs et vos yeux, et des photos de votre visage.

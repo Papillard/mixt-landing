@@ -9,7 +9,8 @@ heroImageAlt: "Femme aux boutons d'acné sur la joue et le front"
 pillar: acne
 ctaTopic: "acné"
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "Des boutons profonds et douloureux qui reviennent à chaque cycle"
   - "Des marques brunes, rouges ou des cicatrices en creux qui restent après les boutons"
@@ -98,8 +99,8 @@ Tous les boutons du bas du visage ne sont pas de l'acné. Trois maladies lui res
 | | Acné hormonale | Rosacée | Dermite péri-orale | Folliculite de rasage ou d'épilation |
 |---|---|---|---|---|
 | Où | Menton, mâchoire, cou | Joues, nez, front, menton | Autour de la bouche et du nez, avec un liseré de peau saine au bord des lèvres | Zones rasées ou épilées |
-| À quoi ça ressemble | Boutons rouges, kystes, comédons | Rougeurs qui vont et viennent, petits boutons rouges, pas de points noirs | Petits boutons rouges groupés, peau qui tiraille ou brûle | Petits boutons centrés sur un poil, poils incarnés |
-| Ce qui déclenche | Cycle, pilule, stress | Chaleur, soleil, alcool, plats épicés | Crèmes riches, corticoïdes appliqués sur le visage | Rasoir, cire, pince |
+| À quoi ça ressemble | Boutons rouges, kystes, comédons | Rougeurs qui vont et viennent, petits boutons rouges, sans comédons ouverts (points noirs) ni fermés (microkystes, points blancs) | Petits boutons rouges groupés, peau qui tiraille ou brûle | Petits boutons centrés sur un poil, poils incarnés |
+| Ce qui déclenche | Cycle, pilule, stress | Chaleur, soleil, alcool, plats épicés, corticoïdes en crème | Crèmes riches, corticoïdes appliqués sur le visage | Rasoir, cire, pince |
 
 La [rosacée papulo-pustuleuse](/blog/rosacee-papulo-pustuleuse/) est la confusion la plus fréquente : elle donne aussi des boutons rouges, mais sans points noirs ni microkystes, avec des rougeurs de fond et une peau sensible. Les traitements de l'acné, appliqués sur une rosacée, l'irritent souvent. Si vous avez des rougeurs qui montent avec la chaleur en plus des boutons, notre page [rosacée et couperose](/rosacee/) peut vous aider à faire le point.
 
@@ -123,7 +124,7 @@ Une routine courte, tenue tous les jours, fait plus que dix produits qui s'irrit
 **Matin**
 
 1. Un nettoyant doux, sans savon et sans parfum, rincé à l'eau tiède.
-2. Une crème hydratante légère, non comédogène.
+2. Si nécessaire, une crème hydratante légère, non comédogène.
 3. Un écran solaire SPF 50 : il limite les marques brunes laissées par les boutons.
 
 **Soir**
@@ -138,7 +139,7 @@ Donnez à une routine deux à trois mois avant de juger : la peau met environ qu
 
 Quand la routine ne suffit pas, un médecin peut proposer un traitement adapté au type de boutons, à leur gravité et à votre situation (contraception, projet de grossesse). Les noms ci-dessous sont des molécules, données à titre d'information pour comprendre ce dont on parle, pas une liste à demander.
 
-**Sur la peau.** Les rétinoïdes locaux (adapalène, trétinoïne) débouchent les pores et agissent sur les microkystes. Le peroxyde de benzoyle réduit les bactéries et l'inflammation. L'acide azélaïque agit sur les boutons et sur les marques brunes. Ces actifs sont souvent associés, sur prescription, dans une même préparation dont le médecin choisit les dosages, si c'est indiqué.
+**Sur la peau.** Les rétinoïdes locaux (adapalène, trétinoïne) débouchent les pores et agissent sur les microkystes. Le peroxyde de benzoyle réduit les bactéries et l'inflammation. L'acide azélaïque agit sur les boutons et sur les marques brunes. Des antibiotiques locaux (érythromycine, clindamycine), associés aux rétinoïdes ou au peroxyde de benzoyle, peuvent aussi être prescrits. Ces actifs sont souvent associés, sur prescription, dans une même préparation dont le médecin choisit les dosages, si c'est indiqué.
 
 **Par la bouche.** Un antibiotique de la famille des cyclines (doxycycline, lymécycline) peut être prescrit pour une poussée inflammatoire, sur quelques mois, toujours avec un traitement local. Certaines pilules œstroprogestatives aident quand une contraception est aussi souhaitée. La spironolactone, qui freine l'action des androgènes sur la peau, est utilisée dans plusieurs pays pour l'acné hormonale de la femme adulte ; en France, elle n'a pas d'autorisation officielle dans cette indication et sa prescription relève du médecin, au cas par cas. L'isotrétinoïne est réservée aux acnés sévères ou qui résistent aux autres traitements, avec une contraception obligatoire et un suivi strict.
 

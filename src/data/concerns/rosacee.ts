@@ -81,7 +81,7 @@ export const rosacee: Concern = {
     },
     {
       q: 'La rosacée peut-elle toucher les yeux ?',
-      a: "Oui, on parle de rosacée oculaire : yeux secs, rouges, qui piquent ou paupières irritées. Signalez-le pendant la consultation. En cas de douleur ou de baisse de la vision, consultez rapidement un ophtalmologiste.",
+      a: "Oui, on parle de rosacée oculaire : yeux secs, rouges, qui piquent ou paupières irritées. Signalez-le pendant la consultation. En cas de douleur ou de baisse de la vision, consultez rapidement un ophtalmologue.",
     },
     {
       q: 'Crème contre la rosacée : avec ou sans ordonnance ?',

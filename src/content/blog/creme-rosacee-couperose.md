@@ -8,7 +8,8 @@ heroImage: "/images/real/produit-cremes-plateau-inox-01.webp"
 heroImageAlt: "Quatre textures de crèmes posées sur un plateau en inox"
 pillar: "rosacee"
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "Des boutons rouges ou des pustules apparaissent sur les joues, le nez ou le menton"
   - "Les rougeurs restent présentes en permanence, même sans chaleur ni émotion"
@@ -87,6 +88,7 @@ Les traitements ci-dessous sont présentés pour comprendre ce qui existe. Le ch
 | Ivermectine (crème) | Inflammation et acariens présents sur la peau (Demodex) |
 | Brimonidine (gel) | Rougeur diffuse, par resserrement temporaire des vaisseaux |
 | Doxycycline (comprimé) | Formes inflammatoires plus étendues |
+| Isotrétinoïne à petites doses (comprimé) | Inflammation, boutons |
 
 Quelques repères pour lire ce tableau :
 
@@ -111,7 +113,7 @@ Faire la différence entre les deux n'est pas toujours évident à l'œil nu. C'
 
 ## Choisir une routine que la peau tolère
 
-Une peau rosacée réagit mal aux routines chargées. La règle la plus utile est de réduire : moins de produits, moins d'ingrédients, des gestes plus doux.
+Quand on a une rosacée, la peau réagit mal aux routines chargées. La règle la plus utile est de réduire : moins de produits, moins d'ingrédients, des gestes plus doux.
 
 ### Le matin
 

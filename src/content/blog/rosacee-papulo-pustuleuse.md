@@ -8,7 +8,8 @@ heroImage: "/images/real/gros-plan-rosacee-joue-01.webp"
 heroImageAlt: "Gros plan d'une joue avec des rougeurs diffuses et de petits boutons rouges, typiques d'une rosacée"
 pillar: rosacee
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "Des boutons rouges reviennent au centre du visage depuis plusieurs semaines, sur un fond de rougeur"
   - "Les produits anti-acné, les gommages ou les acides irritent votre peau au lieu de l'améliorer"
