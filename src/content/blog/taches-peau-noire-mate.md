@@ -8,7 +8,8 @@ heroImage: "/images/real/patiente-peau-noire-portrait-fond-clair-01.webp"
 heroImageAlt: "Portrait sur fond clair d'une femme à la peau noire, petites taches sur les joues"
 pillar: hyperpigmentation
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "Une tache change de taille, de couleur ou de forme, ou ses bords deviennent irréguliers"
   - "Une bande sombre apparaît sous un ongle, ou une tache nouvelle sur la paume ou la plante du pied"
@@ -161,6 +162,7 @@ Ces actifs sont cités ici à titre d'information. Le bon choix, la concentratio
 | Acide tranexamique | Agit en amont sur la composante hormonale et vasculaire du mélasma | Intéressant sur le mélasma, en crème ou sur prescription |
 | Rétinoïdes (rétinol, trétinoïne) | Accélèrent le renouvellement de la peau | Efficaces mais irritants : à introduire lentement pour ne pas créer de taches |
 | Acide kojique, vitamine C | Freinent la fabrication de mélanine | Effet modeste, utiles en complément |
+| Thiamidol | Freine la fabrication de mélanine | Bien toléré, en vente libre, utile sur le mélasma et les marques |
 | Hydroquinone | Bloque fortement la fabrication de mélanine | Sur prescription uniquement, durée limitée, sous surveillance |
 
 Une crème qui pique, rougit ou pèle crée de nouvelles taches sur peau foncée : on commence doucement, quelques soirs par semaine, et on espace si la peau chauffe. Et sans protection solaire quotidienne, aucune crème ne tient ses effets.

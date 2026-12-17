@@ -9,7 +9,8 @@ heroImageAlt: "Portrait de trois quarts, rougeurs diffuses sur le nez et les jou
 pillar: rosacee
 ctaTopic: "couperose"
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "Les rougeurs montent par poussées, avec une sensation de chaleur ou de brûlure"
   - "Des boutons rouges ou des petites pustules apparaissent sur les joues, le nez ou le menton"
@@ -41,7 +42,7 @@ Le mot couperose désigne des petits vaisseaux sanguins dilatés, visibles à tr
 
 Ces vaisseaux existent chez tout le monde. Quand leur paroi perd de sa tonicité, ils restent dilatés en permanence au lieu de se resserrer après un coup de chaud. Le sang qui y circule devient visible, d'autant plus que la peau est claire et fine.
 
-La couperose n'est pas dangereuse. Elle ne fait pas mal en elle-même et ne se transforme pas en autre chose. Mais elle se voit, elle gêne, et beaucoup de personnes passent des années à la cacher sous du fond de teint. Elle a aussi deux origines possibles : une couperose « simple », liée à la peau et au soleil, ou une couperose qui fait partie d'une rosacée. Le traitement n'est pas le même.
+La couperose n'est pas dangereuse. Elle ne fait pas mal en elle-même et ne se transforme pas en autre chose. Mais elle se voit, elle gêne, et beaucoup de personnes passent des années à la cacher sous du fond de teint. Elle a aussi deux origines possibles : une couperose « simple », plus fréquente sur les peaux claires, chez les personnes plus âgées et exposées au soleil, ou une couperose qui fait partie d'une rosacée. Le traitement n'est pas le même.
 
 ## Couperose sur le nez
 

@@ -8,7 +8,8 @@ heroImage: "/images/real/patiente-rosacee-portrait-bras-leve-02.webp"
 heroImageAlt: "Femme aux rougeurs diffuses sur les joues, le nez et le front"
 pillar: "rosacee"
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "Les rougeurs reviennent après une période calme et durent plus de quelques jours"
   - "Des boutons rouges ou des pustules réapparaissent"

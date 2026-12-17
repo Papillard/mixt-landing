@@ -9,7 +9,8 @@ heroImageAlt: "Femme de profil, rougeur diffuse sur la joue et la pommette"
 pillar: rosacee
 ctaTopic: "rosacée"
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 faq:
   - q: "Qu'est-ce que la rosacée ?"
     a: "Une maladie inflammatoire chronique de la peau du visage. Elle donne des bouffées de rougeur, une rougeur permanente sur les joues et le nez, parfois des petits vaisseaux visibles, des boutons ou une irritation des yeux, et évolue par poussées. Elle n'est pas contagieuse et n'a rien à voir avec un manque d'hygiène."
@@ -171,6 +172,7 @@ Les substances ci-dessous sont citées pour comprendre ce qui existe. Le choix r
 | Ivermectine | Crème | Inflammation et Demodex, boutons |
 | Brimonidine | Gel | Rougeur diffuse, par un resserrement temporaire des vaisseaux (quelques heures) |
 | Cyclines (doxycycline) | Comprimés | Formes inflammatoires étendues ou atteinte des yeux, au cas par cas et sur une durée limitée |
+| Isotrétinoïne à petites doses | Comprimés | Inflammation, boutons, au cas par cas, avec une contraception obligatoire |
 
 Un traitement local s'utilise sur plusieurs semaines avant que le médecin juge de son effet, et l'effet varie selon les personnes. Il sert souvent ensuite de traitement d'entretien, à un rythme que le médecin adapte. Le médecin peut aussi prescrire une **préparation magistrale**, réalisée en pharmacie pour une personne donnée, s'il veut adapter la texture à une peau très réactive ou associer plusieurs actifs dans un même produit.
 
@@ -210,7 +212,7 @@ Votre rosacée a disparu et vous vous demandez s'il faut continuer le traitement
 
 ## Routine rosacée et gestes du quotidien
 
-Une peau rosacée tolère mal les routines chargées. Moins de produits, mieux choisis : c'est souvent le premier changement qui soulage.
+Quand on a une rosacée, la peau tolère mal les routines chargées. Moins de produits, mieux choisis : c'est souvent le premier changement qui soulage.
 
 ### Le matin
 

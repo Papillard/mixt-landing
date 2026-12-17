@@ -8,7 +8,8 @@ heroImage: "/images/real/patiente-rosacee-cuisine-01.webp"
 heroImageAlt: "Femme de dos qui cuisine devant ses casseroles"
 pillar: rosacee
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "Des rougeurs qui ne redescendent plus entre deux poussées"
   - "Des boutons rouges ou des petits points de pus sur les joues, le nez ou le menton"

@@ -9,7 +9,8 @@ heroImageAlt: "Une personne applique un soin sur son visage dans sa salle de bai
 pillar: acne
 ctaTopic: "acné hormonale"
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "Des boutons profonds et douloureux, sous la peau, qui durent des jours"
   - "Des marques brunes ou des cicatrices en creux qui restent après les boutons"
@@ -55,12 +56,12 @@ Une acné hormonale n'est pas forcément le signe d'un dérèglement. La plupart
 
 Pour tout comprendre sur l'acné adulte et ses traitements, lisez notre page [acné adulte et acné hormonale](/acne/). Ici, on fait le tri dans ce que l'on peut essayer avant, ou en plus.
 
-### Ce que l'acné laisse sur la peau
+### L'acné active et ce qu'elle laisse sur la peau
 
 <div class="grid grid-cols-2 gap-x-5 gap-y-8 my-8">
 <figure class="m-0">
 <img src="/images/real/gros-plan-serie-comedons-fermes-01.webp" alt="Gros plan : comédons fermés et microkystes" loading="lazy" class="w-full rounded-[16px] object-cover" style="aspect-ratio: 4/5; margin: 0;" />
-<figcaption class="mt-3 text-[15px] leading-snug text-ink-3"><strong class="block text-ink text-[16px] mb-1">Comédons fermés et microkystes</strong>Petites bosses blanches sous la peau, sans tête visible, souvent sur le front et le menton.</figcaption>
+<figcaption class="mt-3 text-[15px] leading-snug text-ink-3"><strong class="block text-ink text-[16px] mb-1">Comédons fermés et microkystes</strong>Petites bosses blanches sous la peau, sans tête visible, souvent sur le front et le menton. C'est l'acné active elle-même, pas une trace qu'elle laisse.</figcaption>
 </figure>
 <figure class="m-0">
 <img src="/images/real/gros-plan-serie-marques-acne-01.webp" alt="Gros plan : marques rouges" loading="lazy" class="w-full rounded-[16px] object-cover" style="aspect-ratio: 4/5; margin: 0;" />
@@ -82,7 +83,7 @@ Le médecin regarde ces signes sur vos photos : ils orientent le traitement, et 
 
 Le zinc est l'option la plus cherchée, et c'est aussi celle qui a le plus de données.
 
-**Ce qui est montré.** Le zinc a une action anti-inflammatoire. Plusieurs essais ont testé le zinc par la bouche contre l'acné inflammatoire, celle des boutons rouges. En France, le gluconate de zinc existe d'ailleurs aussi sous forme de médicament pour l'acné inflammatoire légère à modérée. Dans l'essai comparatif le plus cité, publié en 2001 dans la revue *Dermatology*, le gluconate de zinc a fait moins bien qu'un antibiotique de la famille des cyclines, tout en ayant un effet sur les boutons inflammatoires.
+**Ce qui est montré.** Le zinc a une action anti-inflammatoire. Plusieurs essais ont testé le zinc par la bouche contre l'acné inflammatoire, celle des boutons rouges. En France, le gluconate de zinc existe d'ailleurs aussi sous forme de médicament pour l'acné inflammatoire légère à modérée.
 
 **Ce que ça veut dire pour une acné hormonale.** Le zinc peut réduire un peu l'inflammation. Il n'agit pas sur la cause hormonale. Pour des boutons profonds du menton qui reviennent à chaque cycle, il suffit rarement seul.
 
@@ -108,7 +109,7 @@ Le rayon « peau » des pharmacies et des sites en ligne propose des dizaines de
 | Vitamine D | Parfois basse chez les personnes acnéiques, sans preuve qu'en prendre améliore l'acné |
 | Mélanges « équilibre hormonal » (gattilier, palmier nain, etc.) | Peu ou pas d'essais sur l'acné, et des plantes qui peuvent interagir avec la pilule ou un traitement hormonal |
 
-Le « meilleur complément alimentaire contre l'acné hormonale » n'existe pas au sens où on l'espère. Si vous en essayez un, prenez-en un seul à la fois, notez la date de début, et faites le point au bout de trois mois.
+Le « meilleur complément alimentaire contre l'acné hormonale » n'existe pas au sens où on l'espère. Si vous en essayez un, prenez-en un seul à la fois, notez la date de début, et faites le point au bout de trois mois. Une alimentation équilibrée aide aussi la peau à guérir.
 
 ## Probiotiques et magnésium
 
@@ -122,7 +123,7 @@ Le « meilleur complément alimentaire contre l'acné hormonale » n'existe pas 
 
 Les précautions comptent plus que les promesses : jamais pure sur la peau, test sur une petite zone avant, arrêt en cas de rougeur ou de démangeaison. Les huiles essentielles font partie des causes fréquentes d'allergie de contact. Elles sont déconseillées pendant la grossesse et l'allaitement.
 
-**L'argile verte** absorbe le sébum : la peau paraît plus nette et moins brillante quelques heures. Elle n'agit pas sur l'inflammation ni sur la cause hormonale, et laissée trop longtemps elle dessèche et irrite, ce qui peut relancer la production de sébum. Si vous l'aimez, un masque court, une fois par semaine, rincé avant qu'il ne sèche complètement.
+**L'argile verte** absorbe le sébum : la peau paraît plus nette et moins brillante quelques heures. Elle n'agit pas sur l'inflammation ni sur la cause hormonale, et laissée trop longtemps elle dessèche et irrite, ce qui peut relancer la production de sébum. Si vous l'aimez, appliquez un masque court, une fois par semaine, rincé avant qu'il ne sèche complètement.
 
 ## Alimentation anti-acné hormonale
 
@@ -162,13 +163,12 @@ Plus la routine est courte, plus elle est facile à tenir, et plus il est facile
 | Moment | Geste |
 |---|---|
 | Matin | Nettoyant doux · crème hydratante non comédogène · protection solaire |
-| Soir | Nettoyant doux · un seul soin actif si votre peau le tolère · crème hydratante |
-| Une fois par semaine, si vous aimez | Masque d'argile court |
+| Soir | Nettoyant doux · soins actifs introduits progressivement, selon la tolérance de votre peau · crème hydratante |
 
 Trois règles pour l'appliquer :
 
-1. **Un changement à la fois.** Introduisez un produit, attendez quatre semaines avant d'en ajouter un autre.
-2. **Jugez sur trois mois.** Le cycle d'un bouton est long, et une routine se juge sur la durée.
+1. **Un changement à la fois.** Introduisez un produit progressivement (un soir sur deux, en petite quantité), attendez six semaines avant d'en ajouter un autre. Augmentez ensuite le nombre d'actifs et la fréquence selon ce que votre peau tolère.
+2. **Jugez sur trois mois au minimum.** Le cycle d'un bouton est long : en général, on réévalue la routine au bout de trois mois.
 3. **Ne touchez pas les boutons profonds.** Percer un bouton sous la peau augmente le risque de marque et de cicatrice.
 
 Prenez une photo de votre peau au début, à la même lumière, puis une fois par mois. Les progrès lents se voient mal dans le miroir, beaucoup mieux sur des photos datées.

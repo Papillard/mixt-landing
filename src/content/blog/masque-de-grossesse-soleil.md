@@ -8,7 +8,8 @@ heroImage: "/images/real/gros-plan-serie-melasma-01.webp"
 heroImageAlt: "Gros plan d'une joue avec des taches brunes aux contours irréguliers sous l'œil"
 pillar: taches
 datePublished: 2026-11-23
-dateModified: 2026-11-23
+dateModified: 2026-12-16
+reviewedOn: 2026-12-09
 whenToConsult:
   - "Une tache qui change de taille, de couleur ou de contour, ou qui saigne"
   - "Des taches qui foncent ou s'étendent malgré une protection solaire quotidienne"
